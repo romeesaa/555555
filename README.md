@@ -31,4 +31,7 @@ an easter egg :
 
 <img width="63" height="57" alt="image" src="https://github.com/user-attachments/assets/c61ea111-c9c5-44f3-8a72-9805b9095dbc" />
 
+# zine
+<img width="580" height="726" alt="image" src="https://github.com/user-attachments/assets/8a6ae03c-8887-4dfc-82b5-c1338819da42" />
+
 
