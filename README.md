@@ -34,4 +34,27 @@ an easter egg :
 # zine
 <img width="580" height="726" alt="image" src="https://github.com/user-attachments/assets/8a6ae03c-8887-4dfc-82b5-c1338819da42" />
 
+## Bill of Materials (BOM)
+
+| Reference | Qty | Value | Footprint | Datasheet | Cost (PKR) | Vendor Link |
+| :--- | :---: | :--- | :--- | :---: | :---: | :---: |
+| **C1** | 1 | 0.01 µF | `Capacitor_THT:CP_Radial_D5.0mm_P2.00mm` | - | 3.3 | [Multan Electronics](https://multanelectronics.com/?s=10nF%20103%20ceramic%20capacitor&post_type=product) |
+| **C2** | 1 | 1 µF | `Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm` | - | 40 | [Multan Electronics](https://multanelectronics.com/shop/electrolytic-capacitors-of-different-values-in-pakistan/) |
+| **D1–D5, D8–D12** | 10 | LED | `LED_THT:LED_D3.0mm` | - | 30 | [Electronation](https://electronation.pk/shop/common-components/diodes/5mm-led-diffused-led-light-emitting-diode/) |
+| **J1** | 1 | Conn_01x02_Socket | `Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical` | - | 150 | [Multan Electronics](https://multanelectronics.com/shop/hd515-bent-screw-terminal-pcb-mount-right-angle-connector/) |
+| **J2** | 1 | Conn_01x01_Socket | `Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Horizontal` | - | 150 | [Multan Electronics](https://multanelectronics.com/shop/hd515-bent-screw-terminal-pcb-mount-right-angle-connector/) |
+| **R1** | 1 | 1k Ω | `Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal` | - | 1 | [Multan Electronics](https://multanelectronics.com/shop/quarter-1-4-watt-resistors-general-purpose-resistors/) |
+| **R2** | 1 | 470 Ω | `Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal` | - | 1 | [Multan Electronics](https://multanelectronics.com/shop/quarter-1-4-watt-resistors-general-purpose-resistors/) |
+| **RV1** | 1 | 50k Ω | `Potentiometer_THT:Potentiometer_Vishay_T93YA_Vertical` | - | 12 | [PakCircuit](https://pakcircuit.com/product/50k-potentiometer-pot) |
+| **U1** | 1 | NE555P | `Package_DIP:DIP-8_W7.62mm` | [Datasheet](http://www.ti.com/lit/ds/symlink/ne555.pdf) | 25 | [Multan Electronics](https://multanelectronics.com/shop/ne555-555-timer-ic/) |
+| **U3** | 1 | 4017 | `namr:N16` | [Datasheet](http://www.intersil.com/content/dam/Intersil/documents/cd40/cd4017bms-22bms.pdf) | 100 | [Multan Electronics](https://multanelectronics.com/shop/cd-4017-ic-decade-counter/) |
+
+### Cost Summary
+
+| Item | Cost (PKR) | Cost (USD) |
+| :--- | :---: | :---: |
+| **Total Parts** | ~512.3 PKR | ~$1.85 |
+| **PCB Fabrication** | 2,000 – 4,000 PKR | $7.24 – $14.48 |
+| **Shipping** | 500 – 1,000 PKR | $1.61 – $3.62 |
+| **Estimated Total** | **~3,012 – 5,512 PKR** | **~$20.00** |
 
